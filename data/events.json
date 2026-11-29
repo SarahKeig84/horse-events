@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,78 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "allens-hill-hm-93453",
-      "title": "PYO Combined Training & Unaffiliated Dressage &  NEW - MINI SHOW JUMPING & Clear Round",
-      "venueKey": "allens-hill",
-      "date": "2026-11-28",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/93453/PYO+Combined+Training+%2526+Unaffiliated+Dressage+%2526++NEW+-+MINI+SHOW+JUMPING+%2526+Clear+Round",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "ccr-equestrian-553385",
-      "title": "CCR Equestrian Senior British Show Jumping Cat 1 inc Blue Chip Qualifiers",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-11-28",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553385",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "horse-events-dallas-burston-32329",
-      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Saturday 28th Nov",
-      "venueKey": "dallas-burston",
-      "date": "2026-11-28",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-saturday-28th-nov",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "moreton-morrell-572111",
-      "title": "WHPC Open Winter Show Jumping Show EVENT NOW FULL",
-      "venueKey": "moreton-morrell",
-      "date": "2026-11-28",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=572111",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-580239",
-      "title": "Diddy Arena Eventing Sponsored by 608 Equine and Farm Vets",
-      "venueKey": "solihull-rc",
-      "date": "2026-11-28",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=580239",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-571136",
-      "title": "Working Equitation with Emma Taylor",
-      "venueKey": "swallowfield",
-      "date": "2026-11-28",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=571136",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "allens-hill-hm-94613",
       "title": "Showjumping inc BS Club (Open to All) & Ponies with Blue Chip Qualifiers",
       "venueKey": "allens-hill",
@@ -396,18 +324,6 @@
       "time": null,
       "type": "Other",
       "url": "https://horsemonkey.com/uk/equestrian_event/89920/RoR+South+East+and+Midlands+-+Day+Camp+With+Bruce+Haskell%252C++Unicorn+Equestrian+Centre+Stud%252C+GL54+1JZ",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11054",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2026-11-30",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11054",
       "notes": "",
       "source": "auto"
     },
@@ -1356,6 +1272,18 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=553342",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "horse-events-dallas-burston-32555",
+      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Tuesday 29th December 2026",
+      "venueKey": "dallas-burston",
+      "date": "2026-12-29",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-tuesday-29th-december-2026-20261229",
       "notes": "",
       "source": "auto"
     },
@@ -2532,6 +2460,42 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=582357",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-559844",
+      "title": "CCR Equestrian Junior British Show Jumping",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-02-27",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=559844",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-hm-94426",
+      "title": "4533 - BD NW Module 4 Live Judge and Coach training with Richard Baldwin and Hayley Watson-Greaves, Moreton Morrell College",
+      "venueKey": "moreton-morrell",
+      "date": "2027-02-27",
+      "endDate": null,
+      "time": null,
+      "type": "Training",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94426/4533+-+BD+NW+Module+4+Live+Judge+and+Coach+training+with+Richard+Baldwin+and+Hayley+Watson-Greaves%252C+Moreton+Morrell+College",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-583896",
+      "title": "Swallowfield Equestrian British Dressage TQ",
+      "venueKey": "swallowfield",
+      "date": "2027-02-27",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583896",
       "notes": "",
       "source": "auto"
     }
