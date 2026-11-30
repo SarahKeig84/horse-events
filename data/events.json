@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,90 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "allens-hill-hm-94613",
-      "title": "Showjumping inc BS Club (Open to All) & Ponies with Blue Chip Qualifiers",
-      "venueKey": "allens-hill",
-      "date": "2026-11-29",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94613/Showjumping+inc+BS+Club+%2528Open+to+All%2529+%2526+Ponies+with+Blue+Chip+Qualifiers",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "horse-events-dallas-burston-32331",
-      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Sunday 29th Nov",
-      "venueKey": "dallas-burston",
-      "date": "2026-11-29",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-sunday-29th-nov",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "moreton-morrell-553253",
-      "title": "Moreton Morrell RC Unaffiliated Dressage inc Stoneleigh RC Points",
-      "venueKey": "moreton-morrell",
-      "date": "2026-11-29",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553253",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-581327",
-      "title": "Jane Richmond Mini Arena Eventing Clinic",
-      "venueKey": "solihull-rc",
-      "date": "2026-11-29",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581327",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-574422",
-      "title": "Swallowfield Equestrian British Dressage QWL",
-      "venueKey": "swallowfield",
-      "date": "2026-11-29",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=574422",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-578473",
-      "title": "Unaffiliated Short Arena Dressage Series with Trailblazer First Round Qualifiers",
-      "venueKey": "swallowfield",
-      "date": "2026-11-29",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=578473",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "the-unicorn-hm-89920",
-      "title": "RoR South East and Midlands - Day Camp With Bruce Haskell,  Unicorn Equestrian Centre Stud, GL54 1JZ",
-      "venueKey": "the-unicorn",
-      "date": "2026-11-29",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://horsemonkey.com/uk/equestrian_event/89920/RoR+South+East+and+Midlands+-+Day+Camp+With+Bruce+Haskell%252C++Unicorn+Equestrian+Centre+Stud%252C+GL54+1JZ",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "swallowfield-581104",
@@ -1300,6 +1216,18 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-584060",
+      "title": "Arena Eventing Course Hire",
+      "venueKey": "swallowfield",
+      "date": "2026-12-29",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584060",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "ccr-equestrian-553297",
       "title": "CCR Equestrian Clear Rounds",
       "venueKey": "ccr-equestrian",
@@ -1308,6 +1236,18 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=553297",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "horse-events-dallas-burston-32556",
+      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Wednesday 30th December 2026",
+      "venueKey": "dallas-burston",
+      "date": "2026-12-30",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-wednesday-30th-december-2026-20261230",
       "notes": "",
       "source": "auto"
     },
@@ -1324,6 +1264,18 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-584061",
+      "title": "Arena Eventing Course Hire",
+      "venueKey": "swallowfield",
+      "date": "2026-12-30",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584061",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "allens-hill-hm-82365",
       "title": "Allens Hill Membership",
       "venueKey": "allens-hill",
@@ -1332,6 +1284,18 @@
       "time": null,
       "type": "Other",
       "url": "https://horsemonkey.com/uk/equestrian_event/82365/Allens+Hill+Membership",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-584062",
+      "title": "Arena Eventing Course Hire",
+      "venueKey": "swallowfield",
+      "date": "2026-12-31",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584062",
       "notes": "",
       "source": "auto"
     },
@@ -1368,6 +1332,30 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=579610",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-584079",
+      "title": "Swallowfield Equestrian Unaffiliated Stressless Dressage",
+      "venueKey": "swallowfield",
+      "date": "2027-01-03",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584079",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-584100",
+      "title": "Monday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-01-04",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584100",
       "notes": "",
       "source": "auto"
     },
@@ -1464,6 +1452,18 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=572113",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-584081",
+      "title": "Working Equitation with Emma Taylor",
+      "venueKey": "swallowfield",
+      "date": "2027-01-09",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584081",
       "notes": "",
       "source": "auto"
     },
@@ -1648,6 +1648,18 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-584102",
+      "title": "Friday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-01-15",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584102",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "horse-events-aston-le-walls-29596",
       "title": "Aston le Walls KBIS Arena Eventer Challenge Saturday 16th January 2027",
       "venueKey": "aston-le-walls",
@@ -1680,6 +1692,30 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=580794",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "solihull-rc-584160",
+      "title": "Barrier Animal Health Spring Festival 2027 Area Show Jumping Qualifiers",
+      "venueKey": "solihull-rc",
+      "date": "2027-01-16",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584160",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-584080",
+      "title": "Unaffiliated Short Arena Dressage Series with Trailblazer First Round Qualifiers",
+      "venueKey": "swallowfield",
+      "date": "2027-01-16",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584080",
       "notes": "",
       "source": "auto"
     },
@@ -1852,6 +1888,18 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-584082",
+      "title": "Working Equitation with Emma Taylor",
+      "venueKey": "swallowfield",
+      "date": "2027-01-24",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584082",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "lowlands-ecpro-11223",
       "title": "Tea with a Pony",
       "venueKey": "lowlands",
@@ -1860,6 +1908,18 @@
       "time": null,
       "type": "Other",
       "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11223",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-584101",
+      "title": "Monday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-01-25",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584101",
       "notes": "",
       "source": "auto"
     },
@@ -2148,6 +2208,18 @@
       "time": null,
       "type": "Show",
       "url": "https://www.horse-events.co.uk/horse-events/aston-le-walls-kbis-arena-eventer-challenge-championship-saturday-6th-february-2027",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-584083",
+      "title": "Unaffiliated Show Jumping (including Trailblazers Qualifiers)",
+      "venueKey": "swallowfield",
+      "date": "2027-02-06",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584083",
       "notes": "",
       "source": "auto"
     },
@@ -2496,6 +2568,30 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583896",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-583829",
+      "title": "Charlotte Wittbom in Hand Horsemanship Clinic - Classical training",
+      "venueKey": "moreton-morrell",
+      "date": "2027-02-28",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=583829",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-583897",
+      "title": "Swallowfield Equestrian British Dressage (P-AM)",
+      "venueKey": "swallowfield",
+      "date": "2027-02-28",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583897",
       "notes": "",
       "source": "auto"
     }
