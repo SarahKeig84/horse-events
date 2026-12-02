@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,42 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "swallowfield-581104",
-      "title": "Evening Test Riding with Lewis Pratley",
-      "venueKey": "swallowfield",
-      "date": "2026-11-30",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581104",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "ccr-equestrian-553339",
-      "title": "CCR Equestrian Senior British Show Jumping Cat 2",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-01",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553339",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "moreton-morrell-573380",
-      "title": "WHPC Pony Club only - Evening Flatwork - Moreton Morrell - Fran",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-01",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=573380",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "ccr-equestrian-553293",
@@ -749,13 +713,13 @@
     },
     {
       "id": "allens-hill-hm-85883",
-      "title": "PYO Combined Training & Unaffiliated Dressage &  NEW - MINI SHOW JUMPING & Clear Round",
+      "title": "Christmas PYO Combined Training & Unaffiliated Dressage &  NEW - MINI SHOW JUMPING & Clear Round",
       "venueKey": "allens-hill",
       "date": "2026-12-12",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/85883/PYO+Combined+Training+%2526+Unaffiliated+Dressage+%2526++NEW+-+MINI+SHOW+JUMPING+%2526+Clear+Round",
+      "url": "https://horsemonkey.com/uk/equestrian_event/85883/Christmas+PYO+Combined+Training+%2526+Unaffiliated+Dressage+%2526++NEW+-+MINI+SHOW+JUMPING+%2526+Clear+Round",
       "notes": "",
       "source": "auto"
     },
@@ -941,25 +905,25 @@
     },
     {
       "id": "allens-hill-hm-92672",
-      "title": "British Dressage Quest QWL",
+      "title": "Christmas British Dressage Quest QWL",
       "venueKey": "allens-hill",
       "date": "2026-12-19",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/92672/British+Dressage+Quest+QWL",
+      "url": "https://horsemonkey.com/uk/equestrian_event/92672/Christmas+British+Dressage+Quest+QWL",
       "notes": "",
       "source": "auto"
     },
     {
       "id": "allens-hill-hm-85550",
-      "title": "Unaffiliated Dressage (I-E) NPS Qualifer (P-N) Team Dressage (I-E)",
+      "title": "Christmas Unaffiliated Dressage (I-E) NPS Qualifier (P-N) Team Dressage (I-E)",
       "venueKey": "allens-hill",
       "date": "2026-12-19",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/85550/Unaffiliated+Dressage+%2528I-E%2529+NPS+Qualifer+%2528P-N%2529+Team+Dressage+%2528I-E%2529",
+      "url": "https://horsemonkey.com/uk/equestrian_event/85550/Christmas+Unaffiliated+Dressage+%2528I-E%2529+NPS+Qualifier+%2528P-N%2529+Team+Dressage+%2528I-E%2529",
       "notes": "",
       "source": "auto"
     },
@@ -1025,13 +989,13 @@
     },
     {
       "id": "allens-hill-hm-94736",
-      "title": "Showjumping - Unaffiliated (60cm - 1.10m)",
+      "title": "Christmas Individual Showjumping - Unaffiliated (60cm - 1.10m)",
       "venueKey": "allens-hill",
       "date": "2026-12-20",
       "endDate": null,
       "time": null,
       "type": "Showjumping",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94736/Showjumping+-+Unaffiliated+%252860cm+-+1.10m%2529",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94736/Christmas+Individual+Showjumping+-+Unaffiliated+%252860cm+-+1.10m%2529",
       "notes": "",
       "source": "auto"
     },
@@ -1408,6 +1372,18 @@
       "source": "auto"
     },
     {
+      "id": "moreton-morrell-584295",
+      "title": "Moreton Morrell Evening Unaff Dress Down Dressage Competition",
+      "venueKey": "moreton-morrell",
+      "date": "2027-01-07",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584295",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "moreton-morrell-582361",
       "title": "WHPC Mounted Games Training - Moreton Morrell  - MG Trainer",
       "venueKey": "moreton-morrell",
@@ -1624,6 +1600,18 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-93691",
+      "title": "British Dressage (P-AM)",
+      "venueKey": "allens-hill",
+      "date": "2027-01-15",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/93691/British+Dressage+%2528P-AM%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "lowlands-ecpro-11220",
       "title": "Tea with a Pony",
       "venueKey": "lowlands",
@@ -1656,6 +1644,18 @@
       "time": null,
       "type": "Other",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584102",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-93688",
+      "title": "British Dressage Quest",
+      "venueKey": "allens-hill",
+      "date": "2027-01-16",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/93688/British+Dressage+Quest",
       "notes": "",
       "source": "auto"
     },
@@ -2176,6 +2176,18 @@
       "source": "auto"
     },
     {
+      "id": "moreton-morrell-584299",
+      "title": "Moreton Morrell Thursday Night Progressive Clear Round Jumping",
+      "venueKey": "moreton-morrell",
+      "date": "2027-02-04",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584299",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "moreton-morrell-582365",
       "title": "WHPC Mounted Games Training - Moreton Morrell  - MG Trainer",
       "venueKey": "moreton-morrell",
@@ -2196,6 +2208,18 @@
       "time": null,
       "type": "Other",
       "url": "https://horsemonkey.com/uk/equestrian_event/92285/4636+2027+Camp+for+all+ages+and+abilities++-++%2540+Unicorn+Trust%252C+Glos+with+Jenny+Ward+%2526+Damian+Hallam",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-94061",
+      "title": "British Dressage (P-GP/PYO FEI)",
+      "venueKey": "allens-hill",
+      "date": "2027-02-06",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94061/British+Dressage+%2528P-GPPYO+FEI%2529",
       "notes": "",
       "source": "auto"
     },
@@ -2308,6 +2332,18 @@
       "source": "auto"
     },
     {
+      "id": "moreton-morrell-584296",
+      "title": "Moreton Morrell Evening Unaff Dress Down Dressage Competition",
+      "venueKey": "moreton-morrell",
+      "date": "2027-02-11",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584296",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "the-unicorn-hm-94723",
       "title": "TAP Training Day (Gloucestershire) - Lucy Jackson flat/ gridwork Clinic at The Unicorn Equestrian Trust, Stow on the Wold",
       "venueKey": "the-unicorn",
@@ -2412,6 +2448,30 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=553347",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-94101",
+      "title": "British Dressage (P-AM)",
+      "venueKey": "allens-hill",
+      "date": "2027-02-19",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94101/British+Dressage+%2528P-AM%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-94104",
+      "title": "British Dressage Quest",
+      "venueKey": "allens-hill",
+      "date": "2027-02-20",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94104/British+Dressage+Quest",
       "notes": "",
       "source": "auto"
     },
@@ -2584,6 +2644,18 @@
       "source": "auto"
     },
     {
+      "id": "moreton-morrell-584298",
+      "title": "Kate Cowell 1 to 1 Dressage Clinic",
+      "venueKey": "moreton-morrell",
+      "date": "2027-02-28",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584298",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "swallowfield-583897",
       "title": "Swallowfield Equestrian British Dressage (P-AM)",
       "venueKey": "swallowfield",
@@ -2592,6 +2664,18 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583897",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-582352",
+      "title": "WHPC Pony Club only - Evening Flatwork/Pole Rally - Moreton Morrell - Clara/Kiri",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-02",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=582352",
       "notes": "",
       "source": "auto"
     }
