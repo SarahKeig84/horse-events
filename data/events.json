@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,30 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "ccr-equestrian-553293",
-      "title": "CCR Equestrian Clear Rounds",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-02",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553293",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-556775",
-      "title": "The Dancing Horse Clinic with Ali Lane",
-      "venueKey": "swallowfield",
-      "date": "2026-12-02",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=556775",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "moreton-morrell-553242",
@@ -2236,6 +2212,18 @@
       "source": "auto"
     },
     {
+      "id": "moreton-morrell-584358",
+      "title": "Moreton Morrell RC Unaffiliated Dressage inc Stoneleigh RC Points",
+      "venueKey": "moreton-morrell",
+      "date": "2027-02-06",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584358",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "swallowfield-584083",
       "title": "Unaffiliated Show Jumping (including Trailblazers Qualifiers)",
       "venueKey": "swallowfield",
@@ -2332,14 +2320,14 @@
       "source": "auto"
     },
     {
-      "id": "moreton-morrell-584296",
+      "id": "moreton-morrell-584359",
       "title": "Moreton Morrell Evening Unaff Dress Down Dressage Competition",
       "venueKey": "moreton-morrell",
       "date": "2027-02-11",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584296",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584359",
       "notes": "",
       "source": "auto"
     },
@@ -2676,6 +2664,18 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=582352",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-553319",
+      "title": "CCR Equestrian Clear Rounds",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-03",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553319",
       "notes": "",
       "source": "auto"
     }
