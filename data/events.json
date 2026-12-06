@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,90 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "allens-hill-hm-90957",
-      "title": "British Dressage (P-GP/PYO FEI)",
-      "venueKey": "allens-hill",
-      "date": "2026-12-05",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/90957/British+Dressage+%2528P-GPPYO+FEI%2529",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "allens-hill-hm-85497",
-      "title": "Unaffiliated Dressage (P-AM)",
-      "venueKey": "allens-hill",
-      "date": "2026-12-05",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/85497/Unaffiliated+Dressage+%2528P-AM%2529",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "ccr-equestrian-553386",
-      "title": "CCR Equestrian Senior British Show Jumping Cat 1",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-05",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553386",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "horse-events-dallas-burston-31136",
-      "title": "LandS Eventing Super Arena Cross Country Pairs Festive Fancy Dress Optional 5th Dec and 6th Dec 2026",
-      "venueKey": "dallas-burston",
-      "date": "2026-12-05",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-super-arena-cross-country-pairs-festive-fancy-dress-optional-5th-dec-2026",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "moreton-morrell-553175",
-      "title": "Kate Cowell 1 to 1 Dressage Clinic",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-05",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553175",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-571137",
-      "title": "Working Equitation with Emma Taylor",
-      "venueKey": "swallowfield",
-      "date": "2026-12-05",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=571137",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-578123",
-      "title": "Wreath Making Workshop with the Flower Barn",
-      "venueKey": "swallowfield",
-      "date": "2026-12-05",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=578123",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "allens-hill-hm-94439",
       "title": "Showjumping - Unaffiliated (60cm - 1.10m)",
       "venueKey": "allens-hill",
@@ -384,18 +300,6 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=574660",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11077",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2026-12-07",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11077",
       "notes": "",
       "source": "auto"
     },
@@ -2616,6 +2520,30 @@
       "time": null,
       "type": "Dressage",
       "url": "https://horsemonkey.com/uk/equestrian_event/94649/British+Dressage+%2528P-AM%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-94653",
+      "title": "British Dressage (P-GP/PYO FEI)",
+      "venueKey": "allens-hill",
+      "date": "2027-03-06",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94653/British+Dressage+%2528P-GPPYO+FEI%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-559845",
+      "title": "CCR Equestrian Junior British Show Jumping",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-06",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=559845",
       "notes": "",
       "source": "auto"
     }
