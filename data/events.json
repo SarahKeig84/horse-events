@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,66 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "allens-hill-hm-94439",
-      "title": "Showjumping - Unaffiliated (60cm - 1.10m)",
-      "venueKey": "allens-hill",
-      "date": "2026-12-06",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94439/Showjumping+-+Unaffiliated+%252860cm+-+1.10m%2529",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "horse-events-aston-le-walls-29595",
-      "title": "Aston le Walls KBIS Arena Eventer Challenge Sunday 6th December 2026",
-      "venueKey": "aston-le-walls",
-      "date": "2026-12-06",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/aston-le-walls-kbis-arena-eventer-challenge-sunday-6th-december-2026",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-565547",
-      "title": "British Dressage (P-GP/PYO FEI)+FS",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-06",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=565547",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-579796",
-      "title": "Unaffiliated Dressage inc Trailblazers first round",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-06",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=579796",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-574660",
-      "title": "Unaffiliated Show Jumping (including Trailblazers Qualifiers)",
-      "venueKey": "swallowfield",
-      "date": "2026-12-06",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=574660",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "moreton-morrell-551179",
@@ -1032,6 +972,18 @@
       "time": null,
       "type": "Other",
       "url": "https://horsemonkey.com/uk/equestrian_event/82365/Allens+Hill+Membership",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "horse-events-dallas-burston-32557",
+      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Thursday 31st December 2026",
+      "venueKey": "dallas-burston",
+      "date": "2026-12-31",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-thursday-31st-december-2026-20261231",
       "notes": "",
       "source": "auto"
     },
@@ -2544,6 +2496,30 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=559845",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "solihull-rc-579810",
+      "title": "British Dressage Combined Training Qualifier",
+      "venueKey": "solihull-rc",
+      "date": "2027-03-07",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=579810",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-583898",
+      "title": "Swallowfield Equestrian British Dressage (P-AM)",
+      "venueKey": "swallowfield",
+      "date": "2027-03-07",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583898",
       "notes": "",
       "source": "auto"
     }
