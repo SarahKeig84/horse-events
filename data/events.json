@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,18 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "moreton-morrell-551179",
-      "title": "Richard Baldwin one to one Dressage Clinic",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-07",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=551179",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "moreton-morrell-573052",
@@ -1337,13 +1325,13 @@
     },
     {
       "id": "allens-hill-hm-93691",
-      "title": "British Dressage (P-AM)",
+      "title": "British Dressage (P-AM) Unaffiliated (P-AM) Long Arena",
       "venueKey": "allens-hill",
       "date": "2027-01-15",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/93691/British+Dressage+%2528P-AM%2529",
+      "url": "https://horsemonkey.com/uk/equestrian_event/93691/British+Dressage+%2528P-AM%2529+Unaffiliated+%2528P-AM%2529+Long+Arena",
       "notes": "",
       "source": "auto"
     },
@@ -2520,6 +2508,18 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583898",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-578151",
+      "title": "Richard Baldwin one to one Dressage Clinic",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-08",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=578151",
       "notes": "",
       "source": "auto"
     }
