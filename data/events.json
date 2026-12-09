@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,30 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "moreton-morrell-573052",
-      "title": "WHPC Pony Club only - Evening Flatwork/Pole Rally - Moreton Morrell - Clara/Kiri",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-08",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=573052",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-538988",
-      "title": "Evening Progressive Clear Round Show Jumping",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-08",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=538988",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "ccr-equestrian-553294",
@@ -1372,18 +1348,6 @@
       "source": "auto"
     },
     {
-      "id": "allens-hill-hm-93688",
-      "title": "British Dressage Quest",
-      "venueKey": "allens-hill",
-      "date": "2027-01-16",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/93688/British+Dressage+Quest",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "horse-events-aston-le-walls-29596",
       "title": "Aston le Walls KBIS Arena Eventer Challenge Saturday 16th January 2027",
       "venueKey": "aston-le-walls",
@@ -1937,13 +1901,13 @@
     },
     {
       "id": "allens-hill-hm-94061",
-      "title": "British Dressage (P-GP/PYO FEI)",
+      "title": "British Dressage (P-GP/PYO FEI) Unaffiliated (P - AM) Long Arena",
       "venueKey": "allens-hill",
       "date": "2027-02-06",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94061/British+Dressage+%2528P-GPPYO+FEI%2529",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94061/British+Dressage+%2528P-GPPYO+FEI%2529+Unaffiliated+%2528P+-+AM%2529+Long+Arena",
       "notes": "",
       "source": "auto"
     },
@@ -2189,13 +2153,13 @@
     },
     {
       "id": "allens-hill-hm-94101",
-      "title": "British Dressage (P-AM)",
+      "title": "British Dressage (P-AM) Unaffiliated Dressage (P - AM) Long Arena",
       "venueKey": "allens-hill",
       "date": "2027-02-19",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94101/British+Dressage+%2528P-AM%2529",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94101/British+Dressage+%2528P-AM%2529+Unaffiliated+Dressage+%2528P+-+AM%2529+Long+Arena",
       "notes": "",
       "source": "auto"
     },
@@ -2453,13 +2417,13 @@
     },
     {
       "id": "allens-hill-hm-94649",
-      "title": "British Dressage (P-AM)",
+      "title": "British Dressage (P-AM) Unaffiliated Dressage (P - AM) Long Arena",
       "venueKey": "allens-hill",
       "date": "2027-03-05",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94649/British+Dressage+%2528P-AM%2529",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94649/British+Dressage+%2528P-AM%2529+Unaffiliated+Dressage+%2528P+-+AM%2529+Long+Arena",
       "notes": "",
       "source": "auto"
     },
@@ -2520,6 +2484,30 @@
       "time": null,
       "type": "Clinic",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=578151",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-553349",
+      "title": "CCR Equestrian Senior British Show Jumping Cat 2",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-09",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553349",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-582358",
+      "title": "WHPC Pony Club only - Evening Flatwork - Moreton Morrell - Fran",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-09",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=582358",
       "notes": "",
       "source": "auto"
     }
