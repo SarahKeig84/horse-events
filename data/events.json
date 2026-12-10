@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,54 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "ccr-equestrian-553294",
-      "title": "CCR Equestrian Clear Rounds",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553294",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-566816",
-      "title": "Senior British Show Jumping Cat 2",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=566816",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-571279",
-      "title": "Indoor Festive Polework Clinic with Jo Swain",
-      "venueKey": "swallowfield",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=571279",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-556776",
-      "title": "The Dancing Horse Clinic with Ali Lane",
-      "venueKey": "swallowfield",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=556776",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "ccr-equestrian-553340",
       "title": "CCR Equestrian Senior British Show Jumping Cat 2",
       "venueKey": "ccr-equestrian",
@@ -336,30 +288,6 @@
       "time": null,
       "type": "Dressage",
       "url": "https://horsemonkey.com/uk/equestrian_event/85856/PYO+Combined+Training+%2528I-E+50cm-1.00m%2529%252C+Unaffiliated+Dressage+%2528I-E%2529+%2526+Clear+Round+Showjumping",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-10706",
-      "title": "Friday Clinic with Jo Hayward",
-      "venueKey": "lowlands",
-      "date": "2026-12-11",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/10706",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11079",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2026-12-11",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11079",
       "notes": "",
       "source": "auto"
     },
@@ -696,6 +624,18 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583493",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-hm-95455",
+      "title": "4613 - FREE Medium to Advanced Medium Training Opportunity at Moreton Morrell",
+      "venueKey": "moreton-morrell",
+      "date": "2026-12-21",
+      "endDate": null,
+      "time": null,
+      "type": "Training",
+      "url": "https://horsemonkey.com/uk/equestrian_event/95455/4613+-+FREE+Medium+to+Advanced+Medium+Training+Opportunity+at+Moreton+Morrell",
       "notes": "",
       "source": "auto"
     },
@@ -2508,6 +2448,42 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=582358",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-553321",
+      "title": "CCR Equestrian Clear Rounds",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-10",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553321",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-555863",
+      "title": "CCR Equestrian Clear Rounds ARENA EVENTING",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-10",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=555863",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-581918",
+      "title": "The Dancing Horse Clinic with Ali Lane",
+      "venueKey": "swallowfield",
+      "date": "2027-03-10",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581918",
       "notes": "",
       "source": "auto"
     }
