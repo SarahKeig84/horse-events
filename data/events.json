@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,42 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "ccr-equestrian-553340",
-      "title": "CCR Equestrian Senior British Show Jumping Cat 2",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-10",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553340",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "moreton-morrell-553254",
-      "title": "Moreton Morrell Evening Unaff Dress Down Dressage Competition",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-10",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553254",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-581459",
-      "title": "Richard Seals Showjumping Clinic",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-10",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581459",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "allens-hill-hm-85856",
@@ -1036,6 +1000,18 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-585631",
+      "title": "Friday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-01-08",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585631",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "the-unicorn-hm-94722",
       "title": "TAP Training Day (Gloucestershire) - Lucy Jackson flat/ gridwork Clinic at The Unicorn Equestrian Trust, Stow on the Wold",
       "venueKey": "the-unicorn",
@@ -1224,6 +1200,18 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=565549",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "solihull-rc-585554",
+      "title": "Unaffiliated Dressage inc Trailblazers first round",
+      "venueKey": "solihull-rc",
+      "date": "2027-01-14",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585554",
       "notes": "",
       "source": "auto"
     },
@@ -1492,6 +1480,18 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-585632",
+      "title": "Friday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-01-22",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585632",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "ccr-equestrian-559843",
       "title": "CCR Equestrian Junior British Show Jumping",
       "venueKey": "ccr-equestrian",
@@ -1744,6 +1744,18 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-585628",
+      "title": "Monday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-02-01",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585628",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "moreton-morrell-582350",
       "title": "WHPC Pony Club only - Evening Flatwork/Pole Rally - Moreton Morrell - Clara/Kiri",
       "venueKey": "moreton-morrell",
@@ -1824,6 +1836,18 @@
       "time": null,
       "type": "Training",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=582365",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-585633",
+      "title": "Friday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-02-05",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585633",
       "notes": "",
       "source": "auto"
     },
@@ -1920,6 +1944,18 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=572114",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-585629",
+      "title": "Monday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-02-08",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585629",
       "notes": "",
       "source": "auto"
     },
@@ -2104,6 +2140,18 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-585634",
+      "title": "Friday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-02-19",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585634",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "allens-hill-hm-94104",
       "title": "British Dressage Quest",
       "venueKey": "allens-hill",
@@ -2148,6 +2196,18 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581069",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-585630",
+      "title": "Monday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2027-02-22",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585630",
       "notes": "",
       "source": "auto"
     },
@@ -2484,6 +2544,18 @@
       "time": null,
       "type": "Clinic",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581918",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-584360",
+      "title": "Moreton Morrell Evening Unaff Dress Down Dressage Competition",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-11",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584360",
       "notes": "",
       "source": "auto"
     }
