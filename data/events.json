@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,30 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "ccr-equestrian-553341",
-      "title": "CCR Equestrian Senior British Show Jumping Cat 2",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-15",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553341",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "moreton-morrell-553184",
-      "title": "James McCullough Evening Pole Work Clinic",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-15",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553184",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "ccr-equestrian-553295",
       "title": "CCR Equestrian Clear Rounds",
       "venueKey": "ccr-equestrian",
@@ -484,18 +460,6 @@
       "source": "auto"
     },
     {
-      "id": "moreton-morrell-573053",
-      "title": "WHPC Pony Club only - Evening Flatwork Rally - Moreton Morrell - Clara/Kiri",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-22",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=573053",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "ccr-equestrian-553296",
       "title": "CCR Equestrian Clear Rounds",
       "venueKey": "ccr-equestrian",
@@ -588,6 +552,18 @@
       "time": null,
       "type": "Training",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=580486",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-585810",
+      "title": "Monday Club Ride (Open to Club Members Only)",
+      "venueKey": "swallowfield",
+      "date": "2026-12-28",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585810",
       "notes": "",
       "source": "auto"
     },
@@ -1109,13 +1085,13 @@
     },
     {
       "id": "allens-hill-hm-93691",
-      "title": "British Dressage (P-AM) Unaffiliated (P-AM) Long Arena",
+      "title": "1-British Dressage (P-AM)   2-Unaffiliated (P-AM) Long Arena",
       "venueKey": "allens-hill",
       "date": "2027-01-15",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/93691/British+Dressage+%2528P-AM%2529+Unaffiliated+%2528P-AM%2529+Long+Arena",
+      "url": "https://horsemonkey.com/uk/equestrian_event/93691/1-British+Dressage+%2528P-AM%2529+++2-Unaffiliated+%2528P-AM%2529+Long+Arena",
       "notes": "",
       "source": "auto"
     },
@@ -1793,13 +1769,13 @@
     },
     {
       "id": "allens-hill-hm-94061",
-      "title": "British Dressage (P-GP/PYO FEI) Unaffiliated (P - AM) Long Arena",
+      "title": "1-British Dressage (P-GP/PYO FEI)  2-Unaffiliated (P- AM) Long Arena",
       "venueKey": "allens-hill",
       "date": "2027-02-06",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94061/British+Dressage+%2528P-GPPYO+FEI%2529+Unaffiliated+%2528P+-+AM%2529+Long+Arena",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94061/1-British+Dressage+%2528P-GPPYO+FEI%2529++2-Unaffiliated+%2528P-+AM%2529+Long+Arena",
       "notes": "",
       "source": "auto"
     },
@@ -1984,6 +1960,18 @@
       "source": "auto"
     },
     {
+      "id": "horse-events-aston-le-walls-32963",
+      "title": "Aston-le-Walls 2 Phase Schooling Day Show Jumping and Cross Country Saturday 13th Feb 2027",
+      "venueKey": "aston-le-walls",
+      "date": "2027-02-13",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.horse-events.co.uk/horse-events/aston-le-walls-2-phase-schooling-day-show-jumping-and-cross-country-saturday-13th-feb-2027",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "ccr-equestrian-553388",
       "title": "CCR Equestrian Senior British Show Jumping Cat 1 inc Blue Chip Qualifiers",
       "venueKey": "ccr-equestrian",
@@ -2092,18 +2080,6 @@
       "source": "auto"
     },
     {
-      "id": "allens-hill-hm-94101",
-      "title": "British Dressage (P-AM) Unaffiliated Dressage (P - AM) Long Arena",
-      "venueKey": "allens-hill",
-      "date": "2027-02-19",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94101/British+Dressage+%2528P-AM%2529+Unaffiliated+Dressage+%2528P+-+AM%2529+Long+Arena",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "lowlands-ecpro-11284",
       "title": "Friday Clinic with Jo Hayward",
       "venueKey": "lowlands",
@@ -2141,13 +2117,13 @@
     },
     {
       "id": "allens-hill-hm-94104",
-      "title": "British Dressage Quest",
+      "title": "1-British Dressage Quest  2-Unaffiliated Dressage  3-Unaffiliated Team Dressage",
       "venueKey": "allens-hill",
       "date": "2027-02-20",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94104/British+Dressage+Quest",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94104/1-British+Dressage+Quest++2-Unaffiliated+Dressage++3-Unaffiliated+Team+Dressage",
       "notes": "",
       "source": "auto"
     },
@@ -2441,13 +2417,13 @@
     },
     {
       "id": "allens-hill-hm-94649",
-      "title": "British Dressage (P-AM) Unaffiliated Dressage (P - AM) Long Arena",
+      "title": "1-British Dressage (P-AM)  2-Unaffiliated Dressage (P-AM) Long Arena",
       "venueKey": "allens-hill",
       "date": "2027-03-05",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94649/British+Dressage+%2528P-AM%2529+Unaffiliated+Dressage+%2528P+-+AM%2529+Long+Arena",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94649/1-British+Dressage+%2528P-AM%2529++2-Unaffiliated+Dressage+%2528P-AM%2529+Long+Arena",
       "notes": "",
       "source": "auto"
     },
@@ -2477,13 +2453,13 @@
     },
     {
       "id": "allens-hill-hm-94653",
-      "title": "British Dressage (P-GP/PYO FEI)",
+      "title": "1-British Dressage (P-GP/PYO FEI)  2-Unaffiliated Dressage(P-AM) long arena",
       "venueKey": "allens-hill",
       "date": "2027-03-06",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94653/British+Dressage+%2528P-GPPYO+FEI%2529",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94653/1-British+Dressage+%2528P-GPPYO+FEI%2529++2-Unaffiliated+Dressage%2528P-AM%2529+long+arena",
       "notes": "",
       "source": "auto"
     },
