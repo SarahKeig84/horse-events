@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,42 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "moreton-morrell-573381",
-      "title": "WHPC Pony Club only - Evening Flatwork - Moreton Morrell - Fran",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-17",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=573381",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-565579",
-      "title": "British Dressage (P-GP/PYO FEI)+PE+PEFS",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-17",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=565579",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-581066",
-      "title": "Unaffiliated Dressage inc Trailblazers first round",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-17",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581066",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "allens-hill-hm-92670",
@@ -820,18 +784,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11280",
-      "title": "Friday Clinic with Jo Hayward",
-      "venueKey": "lowlands",
-      "date": "2027-01-08",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11280",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "moreton-morrell-582361",
       "title": "WHPC Mounted Games Training - Moreton Morrell  - MG Trainer",
       "venueKey": "moreton-morrell",
@@ -952,18 +904,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11219",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-01-11",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11219",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "ccr-equestrian-553344",
       "title": "CCR Equestrian Senior British Show Jumping Cat 2",
       "venueKey": "ccr-equestrian",
@@ -1048,18 +988,6 @@
       "source": "auto"
     },
     {
-      "id": "solihull-rc-585554",
-      "title": "Unaffiliated Dressage inc Trailblazers first round",
-      "venueKey": "solihull-rc",
-      "date": "2027-01-14",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585554",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "solihull-rc-581073",
       "title": "Unaffiliated Dressage inc Trailblazers first round",
       "venueKey": "solihull-rc",
@@ -1080,18 +1008,6 @@
       "time": null,
       "type": "Dressage",
       "url": "https://horsemonkey.com/uk/equestrian_event/93691/1-British+Dressage+%2528P-AM%2529+++2-Unaffiliated+%2528P-AM%2529+Long+Arena",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11220",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-01-15",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11220",
       "notes": "",
       "source": "auto"
     },
@@ -1204,18 +1120,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11221",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-01-18",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11221",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "moreton-morrell-578149",
       "title": "Richard Baldwin one to one Dressage Clinic",
       "venueKey": "moreton-morrell",
@@ -1300,30 +1204,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11281",
-      "title": "Friday Clinic with Jo Hayward",
-      "venueKey": "lowlands",
-      "date": "2027-01-22",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11281",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11222",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-01-22",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11222",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "moreton-morrell-582363",
       "title": "WHPC Mounted Games Training - Moreton Morrell  - MG Trainer",
       "venueKey": "moreton-morrell",
@@ -1380,18 +1260,6 @@
       "time": null,
       "type": "Other",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584082",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11223",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-01-25",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11223",
       "notes": "",
       "source": "auto"
     },
@@ -1492,30 +1360,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11282",
-      "title": "Friday Clinic with Jo Hayward",
-      "venueKey": "lowlands",
-      "date": "2027-01-29",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11282",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11224",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-01-29",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11224",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "moreton-morrell-582364",
       "title": "WHPC Mounted Games Training - Moreton Morrell  - MG Trainer",
       "venueKey": "moreton-morrell",
@@ -1596,18 +1440,6 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=580425",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11268",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-02-01",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11268",
       "notes": "",
       "source": "auto"
     },
@@ -1704,18 +1536,6 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=584299",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11269",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-02-05",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11269",
       "notes": "",
       "source": "auto"
     },
@@ -1924,30 +1744,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11283",
-      "title": "Friday Clinic with Jo Hayward",
-      "venueKey": "lowlands",
-      "date": "2027-02-12",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11283",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11270",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-02-12",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11270",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "the-unicorn-hm-94723",
       "title": "TAP Training Day (Gloucestershire) - Lucy Jackson flat/ gridwork Clinic at The Unicorn Equestrian Trust, Stow on the Wold",
       "venueKey": "the-unicorn",
@@ -2020,18 +1816,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11271",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-02-15",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11271",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "moreton-morrell-578141",
       "title": "Kate Cowell 1 to 1 Dressage Clinic",
       "venueKey": "moreton-morrell",
@@ -2076,30 +1860,6 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=553347",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11284",
-      "title": "Friday Clinic with Jo Hayward",
-      "venueKey": "lowlands",
-      "date": "2027-02-19",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11284",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11272",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-02-19",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11272",
       "notes": "",
       "source": "auto"
     },
@@ -2160,18 +1920,6 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581069",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11273",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-02-22",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11273",
       "notes": "",
       "source": "auto"
     },
@@ -2272,18 +2020,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11274",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-02-26",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11274",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "ccr-equestrian-559844",
       "title": "CCR Equestrian Junior British Show Jumping",
       "venueKey": "ccr-equestrian",
@@ -2356,18 +2092,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11275",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-03-01",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11275",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "moreton-morrell-582352",
       "title": "WHPC Pony Club only - Evening Flatwork/Pole Rally - Moreton Morrell - Clara/Kiri",
       "venueKey": "moreton-morrell",
@@ -2428,30 +2152,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11286",
-      "title": "Friday Clinic with Jo Hayward",
-      "venueKey": "lowlands",
-      "date": "2027-03-05",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11286",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11276",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-03-05",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11276",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "allens-hill-hm-94653",
       "title": "1-British Dressage (P-GP/PYO FEI)  2-Unaffiliated Dressage(P-AM) long arena",
       "venueKey": "allens-hill",
@@ -2496,18 +2196,6 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583898",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "lowlands-ecpro-11277",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-03-08",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11277",
       "notes": "",
       "source": "auto"
     },
@@ -2620,18 +2308,6 @@
       "source": "auto"
     },
     {
-      "id": "lowlands-ecpro-11278",
-      "title": "Tea with a Pony",
-      "venueKey": "lowlands",
-      "date": "2027-03-15",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://lowlandsequestriancentre.ecpro.co.uk/events/11278",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "ccr-equestrian-553324",
       "title": "CCR Equestrian Clear Rounds",
       "venueKey": "ccr-equestrian",
@@ -2640,6 +2316,30 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=553324",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-584300",
+      "title": "Moreton Morrell Thursday Night Progressive Clear Round Jumping",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-18",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584300",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "solihull-rc-581071",
+      "title": "Unaffiliated Dressage inc Trailblazers first round",
+      "venueKey": "solihull-rc",
+      "date": "2027-03-18",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581071",
       "notes": "",
       "source": "auto"
     }
