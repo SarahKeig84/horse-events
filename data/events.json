@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,30 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "allens-hill-hm-92670",
-      "title": "British Dressage (P-AM)",
-      "venueKey": "allens-hill",
-      "date": "2026-12-18",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/92670/British+Dressage+%2528P-AM%2529",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "allens-hill-hm-85496",
-      "title": "Unaffiliated Dressage (P-AM)",
-      "venueKey": "allens-hill",
-      "date": "2026-12-18",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/85496/Unaffiliated+Dressage+%2528P-AM%2529",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "allens-hill-hm-92672",
@@ -2340,6 +2316,30 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581071",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-95007",
+      "title": "1-British Dressage (P-AM) Para Equestrian  2-Unaffiliated Dressage (P-AM) Long Arena",
+      "venueKey": "allens-hill",
+      "date": "2027-03-19",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/95007/1-British+Dressage+%2528P-AM%2529+Para+Equestrian++2-Unaffiliated+Dressage+%2528P-AM%2529+Long+Arena",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "the-unicorn-hm-95604",
+      "title": "TAP Training Day (Gloucestershire) - Lucy Jackson flat/ gridwork Clinic at The Unicorn Equestrian Trust, Stow on the Wold",
+      "venueKey": "the-unicorn",
+      "date": "2027-03-19",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://horsemonkey.com/uk/equestrian_event/95604/TAP+Training+Day+%2528Gloucestershire%2529+-+Lucy+Jackson+flat+gridwork+Clinic+at+The+Unicorn+Equestrian+Trust%252C+Stow+on+the+Wold",
       "notes": "",
       "source": "auto"
     }
