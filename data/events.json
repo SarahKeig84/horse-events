@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -242,90 +242,6 @@
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=568641",
       "notes": "Run by RG Equine Training",
       "source": "manual"
-    },
-    {
-      "id": "allens-hill-hm-92672",
-      "title": "Christmas British Dressage Quest QWL",
-      "venueKey": "allens-hill",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/92672/Christmas+British+Dressage+Quest+QWL",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "allens-hill-hm-85550",
-      "title": "Christmas Unaffiliated Dressage (I-E) NPS Qualifier (P-N) Team Dressage (I-E)",
-      "venueKey": "allens-hill",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/85550/Christmas+Unaffiliated+Dressage+%2528I-E%2529+NPS+Qualifier+%2528P-N%2529+Team+Dressage+%2528I-E%2529",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "ccr-equestrian-559841",
-      "title": "CCR Equestrian Junior British Show Jumping inc Blue Chip Qualifiers",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=559841",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "moreton-morrell-553255",
-      "title": "Moreton Morrell RC Unaffiliated Dressage inc Stoneleigh RC Points",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553255",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-581360",
-      "title": "Christmas Fun Show",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": null,
-      "type": "Show",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581360",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-576034",
-      "title": "Swallowfield Equestrian British Dressage (P-AM)+FS",
-      "venueKey": "swallowfield",
-      "date": "2026-12-19",
-      "endDate": "2026-12-20",
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=576034",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-583494",
-      "title": "Unaffiliated Short Arena Dressage Series with Trailblazer First Round Qualifiers",
-      "venueKey": "swallowfield",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583494",
-      "notes": "",
-      "source": "auto"
     },
     {
       "id": "allens-hill-hm-94736",
@@ -664,6 +580,18 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-96012",
+      "title": "Showjumping - Unaffiliated (60cm - 1.10m)",
+      "venueKey": "allens-hill",
+      "date": "2027-01-03",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96012/Showjumping+-+Unaffiliated+%252860cm+-+1.10m%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "swallowfield-579610",
       "title": "Swallowfield Equestrian British Dressage (P-E)",
       "venueKey": "swallowfield",
@@ -732,6 +660,18 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=566817",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-95882",
+      "title": "PYO Combined Training for Eventers (BE90-FEI 5*) long",
+      "venueKey": "allens-hill",
+      "date": "2027-01-07",
+      "endDate": null,
+      "time": null,
+      "type": "Training",
+      "url": "https://horsemonkey.com/uk/equestrian_event/95882/PYO+Combined+Training+for+Eventers+%2528BE90-FEI+5%252A%2529+long",
       "notes": "",
       "source": "auto"
     },
@@ -828,6 +768,18 @@
       "time": null,
       "type": "Other",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584081",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-96014",
+      "title": "Showjumping - Unaffiliated (60cm - 1.10m)",
+      "venueKey": "allens-hill",
+      "date": "2027-01-10",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96014/Showjumping+-+Unaffiliated+%252860cm+-+1.10m%2529",
       "notes": "",
       "source": "auto"
     },
@@ -1072,6 +1024,18 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-96016",
+      "title": "Arena Eventing",
+      "venueKey": "allens-hill",
+      "date": "2027-01-17",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96016/Arena+Eventing",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "horse-events-aston-le-walls-29602",
       "title": "Bloxham Aston Le Walls Eventer Challenge Series Sunday 17th January 2027",
       "venueKey": "aston-le-walls",
@@ -1168,6 +1132,18 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-96011",
+      "title": "PYO Combined Training for Eventers (BE90-FEI 5*) long",
+      "venueKey": "allens-hill",
+      "date": "2027-01-21",
+      "endDate": null,
+      "time": null,
+      "type": "Training",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96011/PYO+Combined+Training+for+Eventers+%2528BE90-FEI+5%252A%2529+long",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "moreton-morrell-571288",
       "title": "James McCullough Evening Pole Work Clinic",
       "venueKey": "moreton-morrell",
@@ -1224,6 +1200,18 @@
       "time": null,
       "type": "Show",
       "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-arena-eventing-inc-qualifier-for-british-eventing-bates-saddles-arena-eventing-championships",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-96015",
+      "title": "Showjumping - Unaffiliated (60cm - 1.10m)",
+      "venueKey": "allens-hill",
+      "date": "2027-01-24",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96015/Showjumping+-+Unaffiliated+%252860cm+-+1.10m%2529",
       "notes": "",
       "source": "auto"
     },
@@ -2284,6 +2272,30 @@
       "source": "auto"
     },
     {
+      "id": "swallowfield-586449",
+      "title": "Swallowfield Equestrian British Dressage (P-AM)",
+      "venueKey": "swallowfield",
+      "date": "2027-03-14",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586449",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-586448",
+      "title": "Swallowfield Equestrian British Dressage TQ",
+      "venueKey": "swallowfield",
+      "date": "2027-03-14",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586448",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "ccr-equestrian-553324",
       "title": "CCR Equestrian Clear Rounds",
       "venueKey": "ccr-equestrian",
@@ -2304,6 +2316,18 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=584300",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "solihull-rc-586445",
+      "title": "British Dressage (P-GP/PYO FEI)+FS",
+      "venueKey": "solihull-rc",
+      "date": "2027-03-18",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586445",
       "notes": "",
       "source": "auto"
     },
@@ -2340,6 +2364,54 @@
       "time": null,
       "type": "Clinic",
       "url": "https://horsemonkey.com/uk/equestrian_event/95604/TAP+Training+Day+%2528Gloucestershire%2529+-+Lucy+Jackson+flat+gridwork+Clinic+at+The+Unicorn+Equestrian+Trust%252C+Stow+on+the+Wold",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-553389",
+      "title": "CCR Equestrian Senior British Show Jumping Cat 1",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-20",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553389",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-584361",
+      "title": "Moreton Morrell RC Unaffiliated Dressage inc Stoneleigh RC Points",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-20",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=584361",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "cotswold-cup-offchurch-bury-2027-03-20",
+      "title": "Cotswold Cup Qualifier",
+      "venueKey": "offchurch-bury",
+      "date": "2027-03-20",
+      "endDate": "2027-03-21",
+      "time": null,
+      "type": "Show",
+      "url": "https://cotswoldcup.co.uk/",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "solihull-rc-583830",
+      "title": "Aspen Cooling Ltd Arena Eventing inc British Eventing ACE Qualifiers",
+      "venueKey": "solihull-rc",
+      "date": "2027-03-20",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583830",
       "notes": "",
       "source": "auto"
     }
