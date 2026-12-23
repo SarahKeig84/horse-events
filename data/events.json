@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -592,6 +592,18 @@
       "source": "auto"
     },
     {
+      "id": "solihull-rc-586601",
+      "title": "Evening Progressive Clear Round Show Jumping",
+      "venueKey": "solihull-rc",
+      "date": "2027-01-05",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586601",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "ccr-equestrian-553299",
       "title": "CCR Equestrian Clear Rounds",
       "venueKey": "ccr-equestrian",
@@ -1084,6 +1096,18 @@
       "source": "auto"
     },
     {
+      "id": "solihull-rc-586602",
+      "title": "Evening Progressive Clear Round Show Jumping",
+      "venueKey": "solihull-rc",
+      "date": "2027-01-19",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586602",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "ccr-equestrian-553307",
       "title": "CCR Equestrian Clear Rounds",
       "venueKey": "ccr-equestrian",
@@ -1152,6 +1176,18 @@
       "time": null,
       "type": "Clinic",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=571288",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "solihull-rc-586637",
+      "title": "Jane Richmond Evening Polework Clinic",
+      "venueKey": "solihull-rc",
+      "date": "2027-01-21",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586637",
       "notes": "",
       "source": "auto"
     },
@@ -1984,6 +2020,18 @@
       "source": "auto"
     },
     {
+      "id": "solihull-rc-586638",
+      "title": "Jane Richmond Evening Polework Clinic",
+      "venueKey": "solihull-rc",
+      "date": "2027-02-24",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586638",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "swallowfield-581917",
       "title": "The Dancing Horse Clinic with Ali Lane",
       "venueKey": "swallowfield",
@@ -2484,6 +2532,18 @@
       "time": null,
       "type": "Clinic",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=578142",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-553350",
+      "title": "CCR Equestrian Senior British Show Jumping Cat 2",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-23",
+      "endDate": null,
+      "time": null,
+      "type": "Showjumping",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553350",
       "notes": "",
       "source": "auto"
     }
