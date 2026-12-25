@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -1168,6 +1168,18 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-96142",
+      "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)",
+      "venueKey": "allens-hill",
+      "date": "2027-01-22",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96142/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "moreton-morrell-582363",
       "title": "WHPC Mounted Games Training - Moreton Morrell  - MG Trainer",
       "venueKey": "moreton-morrell",
@@ -1192,14 +1204,14 @@
       "source": "auto"
     },
     {
-      "id": "allens-hill-hm-96089",
+      "id": "allens-hill-hm-96146",
       "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)  4-Mini Showjumping (Cross pole-70cm)",
       "venueKey": "allens-hill",
       "date": "2027-01-23",
       "endDate": null,
       "time": null,
       "type": "Dressage",
-      "url": "https://horsemonkey.com/uk/equestrian_event/96089/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529++4-Mini+Showjumping+%2528Cross+pole-70cm%2529",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96146/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529++4-Mini+Showjumping+%2528Cross+pole-70cm%2529",
       "notes": "",
       "source": "auto"
     },
@@ -1348,6 +1360,18 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-96143",
+      "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)",
+      "venueKey": "allens-hill",
+      "date": "2027-01-29",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96143/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "moreton-morrell-582364",
       "title": "WHPC Mounted Games Training - Moreton Morrell  - MG Trainer",
       "venueKey": "moreton-morrell",
@@ -1356,6 +1380,18 @@
       "time": null,
       "type": "Training",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=582364",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-96148",
+      "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)  4-Mini Showjumping (Cross pole-70cm)",
+      "venueKey": "allens-hill",
+      "date": "2027-01-30",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96148/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529++4-Mini+Showjumping+%2528Cross+pole-70cm%2529",
       "notes": "",
       "source": "auto"
     },
@@ -1756,6 +1792,18 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-96150",
+      "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)",
+      "venueKey": "allens-hill",
+      "date": "2027-02-12",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96150/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "the-unicorn-hm-94723",
       "title": "TAP Training Day (Gloucestershire) - Lucy Jackson flat/ gridwork Clinic at The Unicorn Equestrian Trust, Stow on the Wold",
       "venueKey": "the-unicorn",
@@ -2068,6 +2116,30 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-96151",
+      "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)",
+      "venueKey": "allens-hill",
+      "date": "2027-02-26",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96151/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-96152",
+      "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)  4-Mini Showjumping (Cross pole-70cm)",
+      "venueKey": "allens-hill",
+      "date": "2027-02-27",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96152/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529++4-Mini+Showjumping+%2528Cross+pole-70cm%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "ccr-equestrian-559844",
       "title": "CCR Equestrian Junior British Show Jumping",
       "venueKey": "ccr-equestrian",
@@ -2368,6 +2440,30 @@
       "source": "auto"
     },
     {
+      "id": "allens-hill-hm-96153",
+      "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)",
+      "venueKey": "allens-hill",
+      "date": "2027-03-12",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96153/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-96154",
+      "title": "1-Combined Training (Cross pole-1.00m PYO)  2-Unaffiliated Dressage (I-E)  3-Clear Round Showjumping Cross pole-1.00m)  4-Mini Showjumping (Cross pole-70cm)",
+      "venueKey": "allens-hill",
+      "date": "2027-03-13",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/96154/1-Combined+Training+%2528Cross+pole-1.00m+PYO%2529++2-Unaffiliated+Dressage+%2528I-E%2529++3-Clear+Round+Showjumping+Cross+pole-1.00m%2529++4-Mini+Showjumping+%2528Cross+pole-70cm%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "ccr-equestrian-553278",
       "title": "CCR Equestrian Arena Eventing",
       "venueKey": "ccr-equestrian",
@@ -2592,6 +2688,30 @@
       "time": null,
       "type": "Clinic",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586639",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-571290",
+      "title": "James McCullough Evening Pole Work Clinic",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-25",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=571290",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-582359",
+      "title": "WHPC Pony Club only - Evening Flatwork - Moreton Morrell - Fran",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-25",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=582359",
       "notes": "",
       "source": "auto"
     }
