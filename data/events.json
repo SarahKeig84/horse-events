@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -2712,6 +2712,42 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=582359",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "allens-hill-hm-95009",
+      "title": "British Dressage Combined Training Qualifier",
+      "venueKey": "allens-hill",
+      "date": "2027-03-27",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://horsemonkey.com/uk/equestrian_event/95009/British+Dressage+Combined+Training+Qualifier",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-553273",
+      "title": "CCR KEYFLOW Unafiliated SJ - Senior & Junior - HARTPURY - TRAILLAZER- CRICKLAND",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-27",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553273",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-586450",
+      "title": "Swallowfield Equestrian British Dressage TQ",
+      "venueKey": "swallowfield",
+      "date": "2027-03-27",
+      "endDate": null,
+      "time": null,
+      "type": "Dressage",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586450",
       "notes": "",
       "source": "auto"
     }
