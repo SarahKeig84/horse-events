@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,66 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "allens-hill-hm-94741",
-      "title": "Christmas Team & Individual Showjumping",
-      "venueKey": "allens-hill",
-      "date": "2026-12-27",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://horsemonkey.com/uk/equestrian_event/94741/Christmas+Team+%2526+Individual+Showjumping",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "horse-events-dallas-burston-32553",
-      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Sunday 27th December",
-      "venueKey": "dallas-burston",
-      "date": "2026-12-27",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-sunday-27th-december-20261227",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-579609",
-      "title": "Swallowfield Equestrian British Dressage QWL",
-      "venueKey": "swallowfield",
-      "date": "2026-12-27",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=579609",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-582496",
-      "title": "The Corner House Equine Mini Arena Eventing",
-      "venueKey": "swallowfield",
-      "date": "2026-12-27",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=582496",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-583495",
-      "title": "Unaffiliated Short Arena Dressage Series with Trailblazer First Round Qualifiers",
-      "venueKey": "swallowfield",
-      "date": "2026-12-27",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583495",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "aston-le-walls-hm-96033",
       "title": "TAP Training Day South East (Oxfordshire) - Sarah Gairdner  SJ & XC day at Aston Le Walls",
       "venueKey": "aston-le-walls",
@@ -504,6 +444,18 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=559842",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "horse-events-dallas-burston-32558",
+      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Saturday 2nd January 2027",
+      "venueKey": "dallas-burston",
+      "date": "2027-01-02",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-saturday-2nd-january-2027-20270102",
       "notes": "",
       "source": "auto"
     },
@@ -1288,26 +1240,14 @@
       "source": "auto"
     },
     {
-      "id": "ccr-equestrian-553309",
-      "title": "CCR Equestrian Clear Rounds",
+      "id": "ccr-equestrian-587148",
+      "title": "CCR Equestrian Clear Round Show Jumping & Arena Eventing",
       "venueKey": "ccr-equestrian",
       "date": "2027-01-27",
       "endDate": null,
       "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553309",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "ccr-equestrian-555861",
-      "title": "CCR Equestrian Clear Rounds ARENA EVENTING",
-      "venueKey": "ccr-equestrian",
-      "date": "2027-01-27",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=555861",
+      "type": "Showjumping",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=587148",
       "notes": "",
       "source": "auto"
     },
