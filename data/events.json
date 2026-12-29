@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,54 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "aston-le-walls-hm-96033",
-      "title": "TAP Training Day South East (Oxfordshire) - Sarah Gairdner  SJ & XC day at Aston Le Walls",
-      "venueKey": "aston-le-walls",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": null,
-      "type": "Training",
-      "url": "https://horsemonkey.com/uk/equestrian_event/96033/TAP+Training+Day+South+East+%2528Oxfordshire%2529+-+Sarah+Gairdner++SJ+%2526+XC+day+at+Aston+Le+Walls",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "horse-events-dallas-burston-32554",
-      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Monday 28th December 2026",
-      "venueKey": "dallas-burston",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-monday-28th-december-2026",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-580486",
-      "title": "Arena Eventing Paired Training Day",
-      "venueKey": "swallowfield",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": null,
-      "type": "Training",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=580486",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-585810",
-      "title": "Monday Club Ride (Open to Club Members Only)",
-      "venueKey": "swallowfield",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=585810",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "ccr-equestrian-553342",
       "title": "CCR Equestrian Senior British Show Jumping Cat 2",
       "venueKey": "ccr-equestrian",
@@ -480,6 +432,18 @@
       "time": null,
       "type": "Showjumping",
       "url": "https://horsemonkey.com/uk/equestrian_event/96012/Showjumping+-+Unaffiliated+%252860cm+-+1.10m%2529",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "horse-events-dallas-burston-32560",
+      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Sunday 3rd January 2027",
+      "venueKey": "dallas-burston",
+      "date": "2027-01-03",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-sunday-3rd-january-2027-20270103",
       "notes": "",
       "source": "auto"
     },
