@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,18 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "ccr-equestrian-553342",
-      "title": "CCR Equestrian Senior British Show Jumping Cat 2",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": null,
-      "type": "Showjumping",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553342",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "horse-events-dallas-burston-32555",
       "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Tuesday 29th December 2026",
       "venueKey": "dallas-burston",
@@ -264,42 +252,6 @@
       "time": null,
       "type": "Other",
       "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-tuesday-29th-december-2026-20261229",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "moreton-morrell-579870",
-      "title": "Moreton Morrell British Dressage (P-GP/PYO FEI)+FS",
-      "venueKey": "moreton-morrell",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": null,
-      "type": "Dressage",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=579870",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-584397",
-      "title": "Jane Richmond Arena Eventing Clinic",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584397",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-584060",
-      "title": "Arena Eventing Course Hire",
-      "venueKey": "swallowfield",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584060",
       "notes": "",
       "source": "auto"
     },
@@ -2652,6 +2604,42 @@
       "time": null,
       "type": "Dressage",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=586450",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "aston-le-walls-hm-94527",
+      "title": "Area 12 Senior Training Camp - Deposit",
+      "venueKey": "aston-le-walls",
+      "date": "2027-03-30",
+      "endDate": "2027-03-31",
+      "time": null,
+      "type": "Training",
+      "url": "https://horsemonkey.com/uk/equestrian_event/94527/Area+12+Senior+Training+Camp+-+Deposit",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-578143",
+      "title": "Kate Cowell 1 to 1 Dressage Clinic",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-30",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=578143",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "moreton-morrell-582353",
+      "title": "WHPC Pony Club only - Fun Mixed Rally - Moreton Morrell - Clara/Kiri",
+      "venueKey": "moreton-morrell",
+      "date": "2027-03-30",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=582353",
       "notes": "",
       "source": "auto"
     }
