@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,66 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "horse-events-dallas-burston-32555",
-      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Tuesday 29th December 2026",
-      "venueKey": "dallas-burston",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-tuesday-29th-december-2026-20261229",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "ccr-equestrian-553297",
-      "title": "CCR Equestrian Clear Rounds",
-      "venueKey": "ccr-equestrian",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553297",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "horse-events-dallas-burston-32556",
-      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Wednesday 30th December 2026",
-      "venueKey": "dallas-burston",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-wednesday-30th-december-2026-20261230",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "solihull-rc-583713",
-      "title": "Jane Richmond Daytime Polework Clinic",
-      "venueKey": "solihull-rc",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": null,
-      "type": "Clinic",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=583713",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-584061",
-      "title": "Arena Eventing Course Hire",
-      "venueKey": "swallowfield",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584061",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "allens-hill-hm-82365",
       "title": "Allens Hill Membership",
       "venueKey": "allens-hill",
@@ -424,6 +364,18 @@
       "source": "auto"
     },
     {
+      "id": "horse-events-dallas-burston-32561",
+      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Monday 4th January 2027",
+      "venueKey": "dallas-burston",
+      "date": "2027-01-04",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-monday-4th-january-2027-20270104",
+      "notes": "",
+      "source": "auto"
+    },
+    {
       "id": "swallowfield-584100",
       "title": "Monday Club Ride (Open to Club Members Only)",
       "venueKey": "swallowfield",
@@ -432,6 +384,18 @@
       "time": null,
       "type": "Other",
       "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584100",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "horse-events-dallas-burston-32562",
+      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Tuesday 5th January 2027",
+      "venueKey": "dallas-burston",
+      "date": "2027-01-05",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-tuesday-5th-january-2027-20270105",
       "notes": "",
       "source": "auto"
     },
@@ -2640,6 +2604,30 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=582353",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "ccr-equestrian-553326",
+      "title": "CCR Equestrian Clear Rounds",
+      "venueKey": "ccr-equestrian",
+      "date": "2027-03-31",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.myridinglife.com/eventdetails.aspx?id=553326",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "swallowfield-581919",
+      "title": "The Dancing Horse Clinic with Ali Lane",
+      "venueKey": "swallowfield",
+      "date": "2027-03-31",
+      "endDate": null,
+      "time": null,
+      "type": "Clinic",
+      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=581919",
       "notes": "",
       "source": "auto"
     }
