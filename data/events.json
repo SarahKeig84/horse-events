@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "venues": [
     {
       "key": "moreton-morrell",
@@ -244,42 +244,6 @@
       "source": "manual"
     },
     {
-      "id": "allens-hill-hm-82365",
-      "title": "Allens Hill Membership",
-      "venueKey": "allens-hill",
-      "date": "2026-12-31",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://horsemonkey.com/uk/equestrian_event/82365/Allens+Hill+Membership",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "horse-events-dallas-burston-32557",
-      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Thursday 31st December 2026",
-      "venueKey": "dallas-burston",
-      "date": "2026-12-31",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-thursday-31st-december-2026-20261231",
-      "notes": "",
-      "source": "auto"
-    },
-    {
-      "id": "swallowfield-584062",
-      "title": "Arena Eventing Course Hire",
-      "venueKey": "swallowfield",
-      "date": "2026-12-31",
-      "endDate": null,
-      "time": null,
-      "type": "Other",
-      "url": "https://www.equineaffairs.com/eventdetails.aspx?id=584062",
-      "notes": "",
-      "source": "auto"
-    },
-    {
       "id": "ccr-equestrian-559842",
       "title": "CCR Equestrian Junior British Show Jumping",
       "venueKey": "ccr-equestrian",
@@ -432,6 +396,18 @@
       "time": null,
       "type": "Other",
       "url": "https://www.myridinglife.com/eventdetails.aspx?id=553299",
+      "notes": "",
+      "source": "auto"
+    },
+    {
+      "id": "horse-events-dallas-burston-32563",
+      "title": "LandS Eventing LTD Assisted Arena Hire at Dallas Burston Polo Club Wednesday 6th January 2027",
+      "venueKey": "dallas-burston",
+      "date": "2027-01-06",
+      "endDate": null,
+      "time": null,
+      "type": "Other",
+      "url": "https://www.horse-events.co.uk/horse-events/lands-eventing-ltd-assisted-arena-hire-at-dallas-burston-polo-club-wednesday-6th-january-2027-20270106",
       "notes": "",
       "source": "auto"
     },
